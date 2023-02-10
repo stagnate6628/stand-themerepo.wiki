@@ -10,6 +10,8 @@ Current working themes
 8. Epsilon
 9. Fragment
 10. Gradient Pulsive
+11. Ozark
+12. Rebound
 
 In progress
 - Missing RTL themes
