@@ -7,3 +7,7 @@ Current working themes
 5. Impulse
 6. Kiddions
 7. Youtube
+
+In progress
+- Missing RTL themes
+- (Decent) Themes from Stand Discord
