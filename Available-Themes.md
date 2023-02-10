@@ -9,6 +9,7 @@ Current working themes
 7. Youtube
 8. Epsilon
 9. Fragment
+10. Gradient Pulsive
 
 In progress
 - Missing RTL themes
