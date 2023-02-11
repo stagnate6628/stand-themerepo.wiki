@@ -12,6 +12,7 @@ Current working themes
 10. Gradient Pulsive
 11. Ozark
 12. Rebound
+13. XCheats
 
 In progress
 - Missing RTL themes
