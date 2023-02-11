@@ -7,13 +7,17 @@ Current working themes
 5. Impulse
 6. Kiddions
 7. Youtube
-8. Epsilon
+8. Epsilon (missing globe)
 9. Fragment
 10. Gradient Pulsive
-11. Ozark
+11. Ozark (missing globe)
 12. Rebound
 13. XCheats
 
 In progress
-- Missing RTL themes
+- Luna
+- Phantom-X
+- Paragon
+- Serendipity
+- Terror
 - (Decent) Themes from Stand Discord
