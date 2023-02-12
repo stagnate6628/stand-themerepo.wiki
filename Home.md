@@ -1,1 +1,1 @@
-Welcome to the stand-profile-helper wiki!
+Navigate the Wiki using the Sidebar.
