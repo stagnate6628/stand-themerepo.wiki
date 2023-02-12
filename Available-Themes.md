@@ -13,9 +13,9 @@ Current working themes
 11. Ozark (missing globe)
 12. Rebound
 13. XCheats
+14. Luna
 
 In progress
-- Luna
 - Phantom-X
 - Paragon
 - Serendipity
