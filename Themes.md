@@ -1,4 +1,4 @@
-Select the theme you want to preview and you will be redirected to its respective page
+Navigate through themes using the sidebar on the right.
 
 ## Stand
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Stand.png)
