@@ -9,6 +9,9 @@ Select the theme you want to preview and you will be redirected to its respectiv
 ## BlackNWhite
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/BlackNWhite.png)
 
+## Cherax
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Cherax.png)
+
 ## Circuit
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Circuit.png)
 
@@ -90,6 +93,9 @@ Select the theme you want to preview and you will be redirected to its respectiv
 ## The Purge
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/The%20Purge.png)
 
+## Windows11
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Windows11.png)
+
 ## X-Force
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/X-Force.png)
 
@@ -98,6 +104,9 @@ Select the theme you want to preview and you will be redirected to its respectiv
 
 ## Youtube
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Youtube.png)
+
+## Zanium
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Zanium.png)
 
 ## Zenitsu
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Zenitsu.png)
