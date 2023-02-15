@@ -1,2 +1,2 @@
-Download **profile_helper.lua** and save it to the **Lua Scripts** folder and run.
-Download **downloader.lua** and save the file into `Lua scripts/Resources` directory. If the `resources` folder inside `Lua Scripts` does not exist, then manually make it.
+1) Download https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/stand-profile-helper.lua and save to %appdata%\Stand\Lua Scripts
+2) Download https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/lib/downloader.lua and save to %appdata%\Stand\Lua Scripts\resources
