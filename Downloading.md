@@ -1,1 +1,0 @@
-Download **profile_helper.lua** and save it to the **Lua Scripts** folder and run.
