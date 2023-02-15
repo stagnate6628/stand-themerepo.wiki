@@ -5,7 +5,7 @@ A theme only requires a profile compatible with Stand. In addition, you may supp
 - Theme Textures/Icons
 - Lua Scripts/Dependencies
 
-TLDR: look at how other profiles load and copy that if you want to follow that path.
+TLDR: look at how other profiles load and copy that if you want to follow that path. To request a theme to be added, create an issue/pr.
 
 ## Prelude
 Themes are unique customizations that allow Stand to adopt unique user interfaces. Therefore, themes should be elegant and exciting for the end-user. Themes without any distinctive aspect to them should not and will not be added to the repository. 
