@@ -69,8 +69,11 @@ Navigate through themes using the sidebar on the right.
 ## Ozark
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Ozark.png)
 
+## Paragon
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Paragon.png)
+
 ## Paragone
-![](https://github.com/stagnate6628/stand-profile-helper/blob/main/Previews/Paragone.png?raw=true)
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Paragone.png)
 
 ## Pink Animated
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Pink%20Animated.png)
