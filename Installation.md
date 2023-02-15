@@ -1,2 +1,2 @@
-1) Download https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/stand-profile-helper.lua and save to %appdata%\Stand\Lua Scripts
-2) Download https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/lib/downloader.lua and save to %appdata%\Stand\Lua Scripts\resources
+1) Download https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/stand-profile-helper.lua and save to `%appdata%\Stand\Lua Scripts`
+2) Download https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/lib/downloader.lua and save to `%appdata%\Stand\Lua Scripts\resources`
