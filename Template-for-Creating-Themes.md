@@ -16,6 +16,21 @@ Profiles should use the recommended Tree Compatibility Version (v43 as of Feb 14
 ## Headers
 There are currently two ways headers can be displayed with the script. The easy way is to let Stand handle that through the `Custom Headers` folder. These will usually be in format `.png` or `.gif`, depending on the theme. Headers through this approach must be in the respective themes' `Custom Headers` folder or the script may ignore your request. However, some themes may want the header to be drawn differently than how Stand would handle it (e.g. positioning). Alternatively, there is support for `.bmp` headers to be downloaded and a corresponding lua script to be downloaded and loaded with the requested profile so the theme looks accurate (see Lua Scripts/Dependencies). Note that some custom headers that come with Stand require manually downloading the header or sharing the header in the repository.
 
+There are 4 conditions that the script checks to download header(s)
+1. Is there a Header.bmp file inside the root directory of the theme?
+   Ok, how about a subheader too?
+   If there is a subheader, then download the header to the resource directory of that theme.
+   Otherwise, download the header to the Custom Headers folder.
+2. Is the header animated and to be controlled by an external script and not Stand?
+   If it is, then download Header1.bmp up to HeaderX.bmp where X is the total number of frames for that header.
+3. Is there a Header.png file inside the root directory of the theme?
+   If yes, then download the header to the Custom Headers directory.
+4. Is there a Custom Headers directory inside the root directory of the theme?
+   If yes, then download all files inside that folder and save to the Custom Headers directory. This is usually for themes that want Stand to handle the 
+   headers for them.
+
+If none of these conditions are met, then the script will automatically hide the header like in the default profile.
+
 ## Footers
 Currently, footers are drawn using the respective lua script that comes with a profile download as Stand doesn't have a method of doing so natively. Footers should be in the format `Footer.bmp` if you want `stand-profile-helper` to download it automatically. Else, it can be downloaded in the corresponding script of the profile downloaded.
 
