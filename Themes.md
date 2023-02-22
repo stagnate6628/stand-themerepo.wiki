@@ -60,6 +60,9 @@ Navigate through themes using the sidebar on the right.
 ## Minimalistic
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Minimalistic.png)
 
+## Off-White
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Off-White.png)
+
 ## Old UI
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Old%20UI.png)
 
