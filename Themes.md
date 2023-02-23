@@ -60,6 +60,9 @@ Navigate through themes using the sidebar on the right.
 ## Minimalistic
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Minimalistic.png)
 
+## Netflix
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Netflix.png)
+
 ## Off-White
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Off-White.png)
 
