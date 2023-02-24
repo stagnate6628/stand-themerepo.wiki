@@ -46,6 +46,7 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Luna.png)
 
 ## Matrix
+*Warning: this theme will take some time to download*
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Matrix.png)
 
 ## Menyoo
@@ -91,6 +92,7 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rockstar%20Admin%20Tools.png)
 
 ## Roses
+*Warning: this theme will take some time to download*
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Roses.png)
 
 ## Space
