@@ -47,6 +47,7 @@ Navigate through themes using the sidebar on the right.
 
 ## Matrix
 *Warning: this theme will take some time to download*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Matrix.png)
 
 ## Menyoo
@@ -93,6 +94,7 @@ Navigate through themes using the sidebar on the right.
 
 ## Roses
 *Warning: this theme will take some time to download*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Roses.png)
 
 ## Space
