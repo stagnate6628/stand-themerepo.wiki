@@ -83,6 +83,9 @@ Navigate through themes using the sidebar on the right.
 ## Paragone
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Paragone.png)
 
+## Phantom X
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Phantom%20X.png)
+
 ## Pink Animated
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Pink%20Animated.png)
 
