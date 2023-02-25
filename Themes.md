@@ -98,6 +98,9 @@ Navigate through themes using the sidebar on the right.
 ## Space
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Space.png)
 
+## Spotify
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Spotify.png)
+
 ## Sunset
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Sunset.png)
 
