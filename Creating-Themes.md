@@ -20,12 +20,13 @@ Basically you will decide if you want Stand to automatically deal with scaling, 
 
 There are 4 conditions that the script checks to download header(s)
 1. Is there a Header.bmp file inside the root directory of the theme?
+   
    Download the header to the resource directory of that theme.
 2. Is the header animated and to be controlled by an external script and not Stand?
+   
    If it is, then download Header1.bmp up to HeaderX.bmp where X is the total number of frames for that header.
-3. Is there a Header.png file inside the root directory of the theme?
-   If yes, then download the header to the Custom Headers directory.
-4. Is there a Custom Headers directory inside the root directory of the theme?
+3. Is there a Custom Headers directory inside the root directory of the theme?
+   
    If yes, then download all files inside that folder and save to the Custom Headers directory. This is usually for themes that want Stand to handle the 
    headers for them.
 
