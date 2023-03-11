@@ -12,11 +12,14 @@ Themes in this repository should be unique. Themes without any distinctive aspec
 
 ## Profiles
 Use Tree Compatibility Version 44
+
 Should be clean and not provide additional functionality outside of customizing Stand
 
 ## Headers
 If you want Stand to deal with it: Use a Custom Headers folder.
+
 If you want a lua script to deal with it: Just dump it in the root of the specified Theme.
+
 If you want no header, do nothing.
 
 ## Footers/Subheaders
@@ -30,4 +33,5 @@ Provide as needed, defaults will be used when not available.
 
 ## Lua Scripts/Dependencies
 Lua Scripts-scripts that draw footers/subheaders
+
 Dependencies-scripts that come with a theme that provide additional functionality (e.g InfOverlay)
