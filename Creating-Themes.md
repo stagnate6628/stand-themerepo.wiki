@@ -5,7 +5,7 @@ A theme requires at minimum a profile. In addition, you may supply
 - Theme Textures/Icons
 - Lua Scripts/Dependencies
 
-TLDR: look at how other themes work and copy that. To request a theme to be added, create an issue/pr with the necessary assets.
+TLDR: look at how other themes work and copy that. To request a theme to be added, create an issue/pr with the necessary assets or in the discord thread.
 
 ## Prelude
 Themes in this repository should be unique. Themes without any distinctive aspect to them should not and will not be added to the repository. 
