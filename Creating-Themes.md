@@ -8,7 +8,7 @@ A theme requires at minimum a profile. In addition, you may supply
 TLDR: look at how other themes work and copy that. To request a theme to be added, create an issue/pr with the necessary assets.
 
 ## Prelude
-Themes are unique customizations that allow Stand to adopt unique user interfaces. Therefore, themes should be elegant and exciting for the end-user. Themes without any distinctive aspect to them should not and will not be added to the repository. 
+Themes in this repository should be unique. Themes without any distinctive aspect to them should not and will not be added to the repository. 
 
 ## Profiles
 Use Tree Compatibility Version 44
