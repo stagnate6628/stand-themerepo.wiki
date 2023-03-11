@@ -1,8 +1,5 @@
 Navigate through themes using the sidebar on the right.
 
-## Stand
-![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Stand.png)
-
 ## 2Take1
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/2Take1.png)
 
@@ -56,8 +53,14 @@ Navigate through themes using the sidebar on the right.
 ## Mercyyy
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Mercyyy.png)
 
+## Midari Ikishima
+![](https://github.com/stagnate6628/stand-profile-helper/blob/main/Previews/Midari%20Ikishima.png)
+
 ## Midnight Violet
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Midnight%20Violet.png)
+
+## Minimalistic Black & White
+![](https://github.com/stagnate6628/stand-profile-helper/blob/main/Previews/Minimalistic%20Black%20%26%20White.png)
 
 ## Minimalistic
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Minimalistic.png)
@@ -106,6 +109,9 @@ Navigate through themes using the sidebar on the right.
 ## Spotify
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Spotify.png)
 
+## Stoners
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Stoners.png)
+
 ## Sunset
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Sunset.png)
 
@@ -129,3 +135,6 @@ Navigate through themes using the sidebar on the right.
 
 ## Zenitsu
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Zenitsu.png)
+
+## Zeus
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Zeus.png)
