@@ -17,3 +17,6 @@ Follow the [installation guide](https://github.com/stagnate6628/stand-profile-he
 Some themes may come with a lua script to draw additional textures. If the theme you downloaded does supply one, make sure the script is loaded; these scripts will be prefixed with '[SPH]'. Even though it should already be enabled with the profile, it may require manual action.
 
 For example if you selected the `Impulse` theme, make sure the `[SPH] Impulse` lua is loaded.
+
+# Manual downloading
+If you do encounter issues with the script and are ultimately unable to resolve them, you may attempt to manually install a theme yourself. The current solution is download the repository as a zip and extracting the relevant contents that you want to the correct path. Some themes may be more tedious than others. Make sure you know what you are doing beforehand.
