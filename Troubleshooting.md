@@ -1,4 +1,4 @@
-# General script troubleshooting:
+# General script troubleshooting
 
 Delete `%appdata%\Stand\Lua Scripts\ProfileHelper.lua`
 
