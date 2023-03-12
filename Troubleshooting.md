@@ -4,7 +4,7 @@ Delete `%appdata%\Stand\Lua Scripts\ProfileHelper.lua`
 
 Delete `%appdata%\Stand\Lua Scripts\Lib\ProfileHelperLib.lua`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ProfileHelperLib.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ProfileHelper.lua.version`
 
 Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ProfileHelperLib.lua.version`
 
