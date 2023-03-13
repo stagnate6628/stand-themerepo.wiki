@@ -20,3 +20,5 @@ For example if you selected the `Impulse` theme, make sure the `[SPH] Impulse` l
 
 # Manual downloading
 If you do encounter issues with the script and are ultimately unable to resolve them, you may attempt to manually install a theme yourself. The current solution is download the repository as a zip and extracting the relevant contents that you want to the correct path. Some themes may be more tedious than others. Make sure you know what you are doing beforehand.
+
+You can also reference the guide: https://support-docs.stand.gg/installing-themes/
