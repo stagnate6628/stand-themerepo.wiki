@@ -1,7 +1,14 @@
-Direct download <https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/stagnate6628/stand-profile-helper/blob/main/ProfileHelper.lua>
+## Direct download 
+<https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/stagnate6628/stand-profile-helper/blob/main/ProfileHelper.lua>
+
 Open the zip and extract to `%appdata%/Stand/Lua Scripts`
 
-Manual download <https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/ProfileHelper.lua> 
+## Manual download
+<https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/ProfileHelper.lua> 
+
 Open the above link and Ctrl+S to `%appdata%/Stand/Lua Scripts`. Make sure the file extension is `.lua` and not `.txt`
 
 Once you have the script in the correct location, you can run it (Stand>Lua Scripts>ProfileHelper) and it will automatically do the initial setup. To select a theme/header, just click on the option and it will automatically download and setup itself.
+
+## Troubleshooting 
+https://github.com/stagnate6628/stand-profile-helper/wiki/Troubleshooting
