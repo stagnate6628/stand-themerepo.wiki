@@ -65,6 +65,9 @@ Navigate through themes using the sidebar on the right.
 ## Minimalistic
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Minimalistic.png)
 
+## NowiryPulsive
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/NowiryPulsive.png)
+
 ## Netflix
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Netflix.png)
 
@@ -94,6 +97,9 @@ Navigate through themes using the sidebar on the right.
 
 ## Rebound
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rebound.png)
+
+## Rockstar Admin Tool
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rockstar%20Admin%20Tool.png)
 
 ## Rockstar Admin Tools
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rockstar%20Admin%20Tools.png)
