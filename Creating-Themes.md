@@ -16,14 +16,14 @@ Use Tree Compatibility Version 44
 Should be clean and not provide additional functionality outside of customizing Stand (such as user-specific features, disabling controls)
 
 ## Headers
-If you want Stand to deal with it: Use a Custom Headers folder.
+If you want Stand to manage headers: Use a Custom Headers folder.
 
-If you want a lua script to deal with it: Just dump it in the root of the specified Theme.
+If you want a lua script to manage headers: Just dump it in the root of the specified Theme.
 
-If you want no header, do nothing.
+If you do not want a header: do nothing.
 
 ## Footers/Subheaders
-Must be provided in the root directory of the Theme.
+Must be provided in the root directory of the Theme and can only be drawn using a provided script.
 
 ## Fonts
 Provide `Font.spritefont` (include the name of the font if you want when making a pr)
