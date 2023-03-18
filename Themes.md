@@ -3,6 +3,9 @@ Navigate through themes using the sidebar on the right.
 ## 2Take1
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/2Take1.png)
 
+## Anime
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Anime.png)
+
 ## BlackNWhite
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/BlackNWhite.png)
 
