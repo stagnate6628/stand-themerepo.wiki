@@ -18,6 +18,9 @@ Some themes may come with a lua script to draw additional textures. If the theme
 
 For example if you selected the `Impulse` theme, make sure the `[SPH] Impulse` lua is loaded.
 
+# Downloading issues
+It may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/
+
 # Manual downloading
 If you do encounter issues with the script and are ultimately unable to resolve them, you may attempt to manually install a theme yourself. The current solution is download the repository as a zip and extracting the relevant contents that you want to the correct path. Some themes may be more tedious than others. Make sure you know what you are doing beforehand.
 
