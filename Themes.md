@@ -4,6 +4,9 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/2Take1.png)
 
 ## Anime
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Anime.png)
 
 ## BlackNWhite
@@ -28,6 +31,9 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Gradient%20Pulsive.png)
 
 ## Hexy
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Hexy.png)
 
 ## Impulse
@@ -40,23 +46,33 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Kokushibo.png)
 
 ## Luna-Impulse
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Luna-Impulse.png)
 
 ## Luna
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Luna.png)
 
 ## Matrix
-*Warning: this theme will take some time to download*
+
+*animated*
 
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Matrix.png)
 
 ## Menyoo
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Menyoo.png)
 
 ## Mercyyy
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Mercyyy.png)
 
 ## Midari Ikishima
+
+*animated*
+
 ![](https://github.com/stagnate6628/stand-profile-helper/blob/main/Previews/Midari%20Ikishima.png)
 
 ## Midnight Violet
@@ -72,6 +88,9 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/NowiryPulsive.png)
 
 ## Netflix
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Netflix.png)
 
 ## Off-White
@@ -96,19 +115,25 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Phantom%20X.png)
 
 ## Pink Animated
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Pink%20Animated.png)
 
 ## Rebound
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rebound.png)
 
 ## Rockstar Admin Tool
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rockstar%20Admin%20Tool.png)
 
 ## Rockstar Admin Tools
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Rockstar%20Admin%20Tools.png)
 
 ## Roses
-*Warning: this theme will take some time to download*
+*animated*
 
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Roses.png)
 
@@ -116,12 +141,18 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Space.png)
 
 ## Spotify
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Spotify.png)
 
 ## Stoners
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Stoners.png)
 
 ## Sunset
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Sunset.png)
 
 ## The Purge
@@ -146,4 +177,7 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Zenitsu.png)
 
 ## Zeus
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Zeus.png)
