@@ -19,7 +19,7 @@ Delete `%appdata%\Stand\Lua Scripts\resources\ProfileHelper`
 
 Delete `%appdata%\Stand`
 
-# Additional Info
+# Notes
 
 Delete downloaded profiles from `%appdata%\Stand\Profiles` as you see fit. Make sure you have a profile available (usually Main) to load and set as active or Stand will force you through the tutorial once you restart the game. 
 
