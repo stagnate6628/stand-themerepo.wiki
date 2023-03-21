@@ -17,5 +17,7 @@ You can also download the repository as Zip but you must:
 - Drag `themes.txt` to `%appdata%/Stand/Lua Scripts/resources/ProfileHelper/`
 - Drag `ProfileHelper.lua` to `%appdata%/Stand/Lua Scripts/`
 
+If you did everything correct, you should be able to load profiles/themes faster without any additional downloads (in most cases.)
+
 ## Troubleshooting 
 https://github.com/stagnate6628/stand-profile-helper/wiki/Troubleshooting
