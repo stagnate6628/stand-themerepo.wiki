@@ -15,6 +15,10 @@ Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ProfileHelpe
 
 Delete `%appdata%\Stand\Lua Scripts\resources\ProfileHelper`
 
+**OR**
+
+Delete `%appdata%\Stand`
+
 # Additional Info
 
 Delete downloaded profiles from `%appdata%\Stand\Profiles` as you see fit. Make sure you have a profile available (usually Main) to load and set as active or Stand will force you through the tutorial once you restart the game. 
