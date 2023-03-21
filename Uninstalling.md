@@ -1,5 +1,7 @@
 # Default Textures/Font
-Before uninstalling the script, there are helpers to reset Stand to a "default appearance state". They reset headers (Header/Custom Header) and textures/font (Theme/..) folders and reloads them in the menu, in which Stand replaces them with its default assets. But it does not apply the default appearance (colors, tabs, etc). Continue to the next section to uninstall the script. 
+Before uninstalling the script, there are helpers in the script to reset Stand to a "default appearance state" (ProfileHelper>Helpers). They reset headers (Header/Custom Header) and textures/font (Theme/..) folders and reloads them in the menu, effectively using the defaults. But it does not apply the default appearance (because if it were to, then you would lose the state of your active profile). 
+
+Continue to the next section to uninstall the script.
 
 # Uninstalling
 
