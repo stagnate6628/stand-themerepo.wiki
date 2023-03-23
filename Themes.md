@@ -1,5 +1,7 @@
 Navigate through themes using the sidebar on the right.
 
+*animated themes will take longer than usual*
+
 ## 2Take1
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/2Take1.png)
 
