@@ -39,6 +39,9 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Hexy.png)
 
 ## Impulse
+
+*animated*
+
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Impulse.png)
 
 ## Kiddions
