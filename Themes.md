@@ -11,8 +11,21 @@ Navigate through themes using the sidebar on the right.
 
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Anime.png)
 
+## Aya
+
+*animated*
+
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Aya.png)
+
 ## BlackNWhite
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/BlackNWhite.png)
+
+## Blue Hour
+
+*animated*
+
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Blue%20Hour.png)
+
 
 ## Cherax
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Cherax.png)
