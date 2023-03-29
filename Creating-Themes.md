@@ -34,4 +34,4 @@ Provide as needed, defaults will be used when not available.
 ## Lua Scripts/Dependencies
 Lua Scripts-scripts that draw footers/subheaders for that profile only. They can also download files not found in the repository.
 
-Dependencies-scripts that come with a theme that provide additional functionality (e.g InfOverlay)
+Dependencies-scripts that come with a theme that provide additional functionality (e.g InfOverlay). These are usually lua scripts that aren't tied to a specific theme and can be used across different profiles.
