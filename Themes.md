@@ -120,6 +120,9 @@ Navigate through themes using the sidebar on the right.
 ## Old UI
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Old%20UI.png)
 
+## Onyx
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Onyx.png)
+
 ## Optimum
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Optimum.png)
 
@@ -157,6 +160,9 @@ Navigate through themes using the sidebar on the right.
 *animated*
 
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Roses.png)
+
+## Sensitive Content
+![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Sensitive%20Content.png)
 
 ## Space
 ![](https://raw.githubusercontent.com/stagnate6628/stand-profile-helper/main/Previews/Space.png)
