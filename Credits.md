@@ -2,6 +2,11 @@ For those that have contributed a header/theme to the repository in no particula
 
 If I have used your content and you want to be added to the list, create an [issue here](https://github.com/stagnate6628/stand-profile-helper/issues/new)
 
+
+***
+
+Special thanks to ukn and Jerrrry123 for their initial work in jump starting this project.
+
 ***
 
 
