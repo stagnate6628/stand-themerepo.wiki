@@ -1,22 +1,22 @@
 # General script troubleshooting
 
-Delete `%appdata%\Stand\Lua Scripts\ProfileHelper.lua`
+Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.lua`
 
-Delete `%appdata%\Stand\Lua Scripts\Lib\ProfileHelperLib.lua`
+Delete `%appdata%\Stand\Lua Scripts\Lib\ThemeRepoLib.lua`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ProfileHelper.lua.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.lua.version`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ProfileHelperLib.lua.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ThemeRepo.lua.version`
 
-Delete `%appdata%\Stand\Lua Scripts\resources\ProfileHelper`
+Delete `%appdata%\Stand\Lua Scripts\resources\ThemeRepo`
 
-Follow the [installation guide](https://github.com/stagnate6628/stand-profile-helper/wiki/Installation) and try again.
+Follow the [installation guide](https://github.com/stagnate6628/stand-themerepo/wiki/Installation) and try again.
 
 # Theme doesn't look like its preview
 
-Some themes may come with a lua script to draw additional textures. If the theme you downloaded does supply one, make sure the script is loaded; these scripts will be prefixed with '[SPH]'. Even though it should already be enabled with the profile, it may require manual action. Also, you can try to load the profile again as it may not have been properly loaded.
+Some themes may come with a lua script to draw additional textures. If the theme you downloaded does supply one, make sure the script is loaded; these scripts will be prefixed with '[ThemeRepo]'. Even though it should already be enabled with the profile, it may require manual action. Also, you can try to load the profile again as it may not have been properly loaded.
 
-For example if you selected the `Impulse` theme, make sure the `[SPH] Impulse` lua is loaded.
+For example if you selected the `Impulse` theme, make sure the `[ThemeRepo] Impulse` lua is loaded.
 
 # Downloading issues
 It may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/
