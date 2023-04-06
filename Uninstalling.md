@@ -1,19 +1,19 @@
 # Default Textures/Font
-Before uninstalling the script, there are helpers in the script to reset Stand to a "default appearance state" (ProfileHelper>Helpers). They reset headers (Header/Custom Header) and textures/font (Theme/..) folders and reloads them in the menu, effectively using the defaults. But it does not apply the default appearance (because if it were to, then you would lose the state of your active profile). 
+Before uninstalling the script, there are helpers in the script to reset Stand to a "default appearance state" (ThemeRepo>Helpers). They reset headers (Header/Custom Header) and textures/font (Theme/..) folders and reloads them in the menu, effectively using the defaults. But it does not apply the default appearance (because if it were to, then you would lose the state of your active profile). 
 
 Continue to the next section to uninstall the script.
 
 # Uninstalling
 
-Delete `%appdata%\Stand\Lua Scripts\ProfileHelper.lua`
+Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.lua`
 
-Delete `%appdata%\Stand\Lua Scripts\Lib\ProfileHelperLib.lua`
+Delete `%appdata%\Stand\Lua Scripts\Lib\ThemeRepoLib.lua`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ProfileHelper.lua.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.lua.version`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ProfileHelperLib.lua.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ThemeRepo.lua.version`
 
-Delete `%appdata%\Stand\Lua Scripts\resources\ProfileHelper`
+Delete `%appdata%\Stand\Lua Scripts\resources\ThemeRepo`
 
 **OR**
 
