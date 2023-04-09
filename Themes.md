@@ -63,6 +63,9 @@ Navigate through themes using the sidebar on the right.
 ## Kokushibo
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Kokushibo.png)
 
+## Legacy Menu Beta
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Legacy%20Menu%20Beta.png)
+
 ## Lewdsex
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Lewdsex.png)
 
