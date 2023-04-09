@@ -1,6 +1,6 @@
-For those that have contributed a header/theme to the repository in no particular order and may be inaccurate
+This list may or may not accurately reflect those that contributed to the repository.
 
-If I have used your content and you want to be added to the list, create an [issue here](https://github.com/stagnate6628/stand-profile-helper/issues/new)
+If I have used your content and you want to be added to the list, create an [issue here](https://github.com/stagnate6628/stand-themerepo/issues/new)
 
 
 ***
