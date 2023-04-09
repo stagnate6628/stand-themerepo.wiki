@@ -78,6 +78,10 @@ Navigate through themes using the sidebar on the right.
 
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Luna-Impulse.png)
 
+## Marin
+
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Marin.png)
+
 ## Matrix
 
 *animated*
