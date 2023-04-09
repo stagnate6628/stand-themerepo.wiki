@@ -1,12 +1,12 @@
 ## Direct download 
-<https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/stagnate6628/stand-themerepo/blob/main/ThemeRepo.lua>
+<https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/stagnate6628/stand-themerepo/blob/main/ThemeRepo.pluto>
 
 Open the zip and extract to `%appdata%/Stand/Lua Scripts`
 
 ## Manual download
-<https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/ThemeRepo.lua> 
+<https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/ThemeRepo.pluto> 
 
-Open the above link and Ctrl+S to `%appdata%/Stand/Lua Scripts`. Make sure the file extension is `.lua` and not `.txt`
+Open the above link and Ctrl+S to `%appdata%/Stand/Lua Scripts`. Make sure the file extension is `.pluto` and not `.txt`
 
 Once you have the script in the correct location, you can run it (Stand>Lua Scripts>ThemeRepo) and it will automatically do the initial setup. To select a theme/header, just click on the option and it will automatically download and setup itself.
 
