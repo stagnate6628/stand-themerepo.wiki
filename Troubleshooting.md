@@ -1,12 +1,10 @@
 # General script troubleshooting
 
-Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.lua`
+Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.pluto`
 
-Delete `%appdata%\Stand\Lua Scripts\Lib\ThemeRepoLib.lua`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.pluto.version`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.lua.version`
-
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ThemeRepo.lua.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ThemeRepo.pluto.version`
 
 Delete `%appdata%\Stand\Lua Scripts\resources\ThemeRepo`
 
