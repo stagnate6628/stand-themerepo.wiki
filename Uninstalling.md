@@ -7,8 +7,6 @@ Continue to the next section to uninstall the script.
 
 Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.lua`
 
-Delete `%appdata%\Stand\Lua Scripts\Lib\ThemeRepoLib.lua`
-
 Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.lua.version`
 
 Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\lib\ThemeRepo.lua.version`
