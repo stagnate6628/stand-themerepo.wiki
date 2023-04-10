@@ -3,7 +3,7 @@ A theme requires at minimum a profile. In addition, you may supply
 - Footers
 - Fonts
 - Theme Textures/Icons
-- Lua Scripts/Dependencies
+- Lua Scripts
 
 TLDR: look at how other themes work and copy that. To request a theme to be added, create an issue/pr with the necessary assets or in the discord thread.
 
