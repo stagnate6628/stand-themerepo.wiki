@@ -1,6 +1,6 @@
 This list may or may not accurately reflect those that contributed headers/themes to the repository.
 
-If I have used your content and you want to be added to the list, create an [issue here](https://github.com/stagnate6628/stand-themerepo/issues/new)
+If I have used your header/theme and you want to be added to the list, create an [issue here](https://github.com/stagnate6628/stand-themerepo/issues/new)
 
 
 ***
