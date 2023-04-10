@@ -28,7 +28,7 @@ Must be provided in the root directory of the Theme and can only be drawn using 
 ## Fonts
 Provide `Font.spritefont` (include the name of the font if you want when making a pr)
 
-## Themes/Textures Folder
+## Themes/Textures/Tabs/Tags
 Provide as needed, defaults will be used when not available.
 
 ## Lua Scripts
