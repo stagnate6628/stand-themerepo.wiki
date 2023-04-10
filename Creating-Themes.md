@@ -16,7 +16,7 @@ Use Tree Compatibility Version 45 (as of 4 / 6 / 2023)
 Should be clean and not provide additional functionality outside of customizing Stand (such as user-specific features, disabling controls)
 
 ## Headers
-If you want Stand to manage headers: Use a Custom Headers folder.
+If you want Stand to manage headers: Use a `"Custom Header"` folder.
 
 If you want a lua script to manage headers: Just dump it in the root of the specified Theme.
 
