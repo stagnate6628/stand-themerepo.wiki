@@ -30,5 +30,13 @@ ThemeRepo/
 ├─ themes.txt
 ```
 
+This is what the file structure should look like inside the Lua Scripts directory:
+```
+Lua Scripts/
+├─ resources/
+│  ├─ ThemeRepo/
+│ ThemeRepo.pluto
+```
+
 ## Troubleshooting 
 https://github.com/stagnate6628/stand-themerepo/wiki/Troubleshooting
