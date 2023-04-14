@@ -13,7 +13,7 @@ You can also download the repository as Zip but you must:
 - Drag `ThemeRepo.pluto` to `%appdata%/Stand/Lua Scripts/`
 
 If you did everything correct, you should be able to load profiles/themes faster without any additional downloads (in most cases.)
-This is what the file structure should look like:
+This is what the file structure should look like inside the resources directory:
 ```
 ThemeRepo/
 ├─ Headers/
