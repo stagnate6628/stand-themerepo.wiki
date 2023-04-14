@@ -10,7 +10,7 @@ You can also download the repository as Zip but you must:
 - Drag the `Themes` folder to `%appdata%/Stand/Lua Scripts/resources/ThemeRepo/`
 - Drag `headers.txt` to `%appdata%/Stand/Lua Scripts/resources/ThemeRepo/` 
 - Drag `themes.txt` to `%appdata%/Stand/Lua Scripts/resources/ThemeRepo/`
-- Drag `ThemeRepo.lua` to `%appdata%/Stand/Lua Scripts/`
+- Drag `ThemeRepo.pluto` to `%appdata%/Stand/Lua Scripts/`
 
 If you did everything correct, you should be able to load profiles/themes faster without any additional downloads (in most cases.)
 This is what the file structure should look like:
