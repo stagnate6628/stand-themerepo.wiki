@@ -168,6 +168,10 @@ Navigate through themes using the sidebar on the right.
 
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Roses.png)
 
+## SPXC3
+
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/SPXC3.png)
+
 ## Sensitive Content
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Sensitive%20Content.png)
 
