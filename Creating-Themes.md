@@ -11,9 +11,11 @@ TLDR: look at how other themes work and copy that. To request a theme to be adde
 Themes in this repository should be unique. Themes without any distinctive aspect to them will not be added to the repository. (In turn which makes the repository easier to maintain.)
 
 ## Profiles
-Use Tree Compatibility Version 45 (as of 4 / 6 / 2023)
+Use Tree Compatibility Version 46 (as of 4 / 21 / 2023)
 
 Should be clean and not provide additional functionality outside of customizing Stand (such as user-specific features, disabling controls)
+
+Note that maintaining an updated Tree Compatibility Version doesn't seem to affect relevant command ref's for the most part, but is advised as per Stand documentation.
 
 ## Headers
 If you want Stand to manage headers: Use a `"Custom Header"` folder.
