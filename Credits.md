@@ -101,3 +101,9 @@ Special thanks to ukn and Jerrrry123 for their initial work in jump starting thi
 * V!B3S#0757
 
 * BloodyPikachu#6969
+
+* hYpercrites
+
+* Super Saiyan Ginger
+
+* Hollywood Collins
