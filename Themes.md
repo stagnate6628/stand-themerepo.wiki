@@ -19,7 +19,7 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Blue Hour
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Blue Hour.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Blue%20Hour.png)
         
 
 ## Cherax
@@ -43,7 +43,7 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Gradient Pulsive
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Gradient Pulsive.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Gradient%20Pulsive.png)
         
 
 ## Hexy
@@ -63,7 +63,7 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Legacy Menu Beta
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Legacy Menu Beta.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Legacy%20Menu%20Beta.png)
         
 
 ## Lewdsex
@@ -95,11 +95,11 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Midari Ikishima
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Midari Ikishima.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Midari%20Ikishima.png)
         
 
 ## Midnight Violet
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Midnight Violet.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Midnight%20Violet.png)
         
 
 ## Minimalistic
@@ -107,7 +107,7 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Minimalistic Black & White
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Minimalistic Black & White.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Minimalistic%20Black%20&%20White.png)
         
 
 ## Netflix
@@ -127,7 +127,7 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Old UI
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Old UI.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Old%20UI.png)
         
 
 ## Onyx
@@ -151,11 +151,11 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Phantom X
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Phantom X.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Phantom%20X.png)
         
 
 ## Pink Animated
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Pink Animated.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Pink%20Animated.png)
         
 
 ## Rebound
@@ -163,11 +163,11 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Rockstar Admin Tool
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Rockstar Admin Tool.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Rockstar%20Admin%20Tool.png)
         
 
 ## Rockstar Admin Tools
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Rockstar Admin Tools.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Rockstar%20Admin%20Tools.png)
         
 
 ## Roses
@@ -175,7 +175,7 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Sensitive Content
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Sensitive Content.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Sensitive%20Content.png)
         
 
 ## Space
@@ -199,11 +199,11 @@ Navigate through themes using the sidebar on the right.
         
 
 ## Superior V
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Superior V.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Superior%20V.png)
         
 
 ## The Purge
-![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/The Purge.png)
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/The%20Purge.png)
         
 
 ## Trooper
