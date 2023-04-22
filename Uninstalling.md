@@ -1,13 +1,13 @@
 # Default Textures/Font
-Before uninstalling the script, there are utilities in the script to reset Stand to a "default appearance state" (ThemeRepo>Utilities). They revert to the defaults for that selected action. But it does not apply the default appearance (because if it were to, then you would lose the state of your active profile). 
+Before uninstalling the script, there are utilities in the script to reset Stand to a "default appearance state" (ThemeRepo>Utilities>Reset). They revert to the defaults for that selected item. But it does not apply the default appearance as there is no simple way to do so.
 
 Continue to the next section to uninstall the script.
 
 # Uninstalling
 
-Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.lua`
+Delete `%appdata%\Stand\Lua Scripts\ThemeRepo.pluto`
 
-Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.lua.version`
+Delete `%appdata%\Stand\Lua Scripts\store\auto-updater\versions\ThemeRepo.pluto.version`
 
 Delete `%appdata%\Stand\Lua Scripts\resources\ThemeRepo`
 
