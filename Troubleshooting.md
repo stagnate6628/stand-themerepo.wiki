@@ -14,6 +14,12 @@ Some themes may come with a lua script to draw additional textures. If the theme
 
 For example if you selected the `Impulse` theme, make sure the `[ThemeRepo] Impulse` lua is loaded.
 
+# Header doesn't look like its preview
+
+This only applies for animated headers as static headers should work just fine...
+
+It may help to change the Frame Interval if you want to adjust the rate of the animation.
+
 # Downloading issues
 It may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/.
 
