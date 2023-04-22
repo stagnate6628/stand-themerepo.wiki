@@ -22,6 +22,10 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Blue%20Hour.png)
         
 
+## Capybara
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Capybara.png)
+        
+
 ## Cherax
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Cherax.png)
         
@@ -118,6 +122,10 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Nocturnal.png)
         
 
+## Nordic Dark
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Nordic%20Dark.png)
+        
+
 ## NowiryPulsive
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/NowiryPulsive.png)
         
@@ -136,6 +144,10 @@ Navigate through themes using the sidebar on the right.
 
 ## Optimum
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Optimum.png)
+        
+
+## OrangeGray
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/OrangeGray.png)
         
 
 ## Ozark
@@ -188,6 +200,10 @@ Navigate through themes using the sidebar on the right.
 
 ## SPXC3
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/SPXC3.png)
+        
+
+## Standsense
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Standsense.png)
         
 
 ## Stoners
