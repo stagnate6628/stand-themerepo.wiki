@@ -17,8 +17,8 @@ Delete `%appdata%\Stand`
 
 # Additional Info
 
-- Deleted downloaded profiles from `%appdata%\Stand\Profiles`
+- Delete downloaded profiles from `%appdata%\Stand\Profiles`
 
-- Deleted downloaded lua scripts from `%appdata%\Stand\Lua Scripts`
+- Delete downloaded lua scripts from `%appdata%\Stand\Lua Scripts`
 
 - Ensure that `%appdata%\Stand\Meta State.txt` is set to **Main** or the name of the profile you want to load on inject, IF you downloaded a theme without "Save To Active Profile" enabled. If you skip this step, Stand will automatically create a new profile under the Active Profile and you will be forced to complete the tutorial.
