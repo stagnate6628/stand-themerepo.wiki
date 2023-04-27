@@ -58,6 +58,10 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Impulse.png)
         
 
+## JinxOnTop
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/JinxOnTop.png)
+        
+
 ## Kiddions
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Kiddions.png)
         
