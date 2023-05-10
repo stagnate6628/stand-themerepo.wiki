@@ -18,10 +18,15 @@ For example if you selected the `Impulse` theme, make sure the `[ThemeRepo] Impu
 
 This only applies for animated headers as static headers should work just fine...
 
-It may help to change the Frame Interval if you want to adjust the rate of the animation.
+As I currently don't have any means of determining the Frame Interval for a header, you may want to adjust the rate of the animation.
+
 
 # Downloading issues
 It may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/.
+
+**OR**
+
+Create a file called "doh.txt" in your Stand folder (%appdata%/Stand). If you already have Stand injected, unload then inject. Now you should be using Cloudflare DNS over HTTPs. [Video guide](https://cdn.discordapp.com/attachments/1072467226495569990/1098047924128194580/SkrqFfW.gif)
 
 # Manual downloading
 If you do encounter issues with the script and are ultimately unable to resolve them, you may attempt to manually install a theme yourself. The current solution is download the repository as a zip and extracting the relevant contents that you want to the correct path. Some themes may be more tedious than others. Make sure you know what you are doing beforehand.
