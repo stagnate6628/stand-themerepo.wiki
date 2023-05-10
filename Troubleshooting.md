@@ -22,11 +22,21 @@ As I currently don't have any means of determining the Frame Interval for a head
 
 
 # Downloading issues
-It may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/.
+
+In most cases, you shouldn't have run into any issue downloading any files.
+
+However, if that is not the case then it may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/.
 
 **OR**
 
 Create a file called "doh.txt" in your Stand folder (%appdata%/Stand). If you already have Stand injected, unload then inject. Now you should be using Cloudflare DNS over HTTPs. [Video guide](https://cdn.discordapp.com/attachments/1072467226495569990/1098047924128194580/SkrqFfW.gif)
+
+Second method explanation:
+
+```
+Hello, it seems like either your individual router settings or your ISP is blocking Stand's traffic.
+For these matters, we've implemented a way to route Stand's traffic through the 1.1.1.1 DNS with ease by simply creating a file in Stand's directory called "doh.txt".
+```
 
 # Manual downloading
 If you do encounter issues with the script and are ultimately unable to resolve them, you may attempt to manually install a theme yourself. The current solution is download the repository as a zip and extracting the relevant contents that you want to the correct path. Some themes may be more tedious than others. Make sure you know what you are doing beforehand.
