@@ -1,21 +1,16 @@
 ## Direct Installation
 https://github.com/stagnate6628/stand-themerepo/releases/download/themerepo/ThemeRepo.pluto
 
-Save the file to `%appdata%\Stand\Lua Scripts` and run it once to finish the initial setup. The script will automatically check for updates daily.
+Save the file to `%appdata%/Stand/Lua Scripts` and run it once to finish the initial setup. The script will automatically check for updates daily.
 
 ## Manual Installation
 
-- First open a file explorer window at `%appdata%/Stand/Lua Scripts`
-
-- Drag `ThemeRepo.pluto` 
-
-- Make a folder called "ThemeRepo" in `%appdata%/Stand/Lua Scripts/resources/`.
-
-\*If you do not see a "resources" folder, then create it.
-
-- Drag all folders (except previews) and text files into the folder.
-
-If you did everything correct, you should be able to load profiles/themes faster without any additional downloads (in most cases.)
+1. Open Stand Launchpad.
+2. Open Stand folder and find the Lua Scripts folder. Go inside it.
+3. From the zip, drag `ThemeRepo.pluto`
+4. Find the `resources` folder and make a folder called `ThemeRepo`. Go inside it.
+4a. If you do not see a `resources` folder, then make it and goto 4b.
+4b. Drag `Headers`, `headers.txt`, `Themes`, `themes.txt` inside the folder
 
 This is what the file structure should look like inside the Lua Scripts directory:
 ```
@@ -24,6 +19,7 @@ Lua Scripts/
 │  ├─ ThemeRepo/
 │ ThemeRepo.pluto
 ```
+
 ## 
 This is what the file structure should look like inside the resources directory:
 ```
