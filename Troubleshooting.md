@@ -36,7 +36,7 @@ Although you shouldn't have any issues downloading anything, you may attempt to 
 
 You can reference the **Theme Installation** guide here: https://support-docs.stand.gg/installing-themes/
 
-\*This doesn't apply well to themes with subheaders/footers. This may require minor code edits.
+\*This method doesn't apply well to themes with subheaders/footers. This may require minor code edits.
 
 # If all else fails
 If you have a reproduceable issue, then you can make an issue detailing how to reproduce the issue. Make sure you provide any relevant info.
