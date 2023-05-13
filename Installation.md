@@ -5,6 +5,8 @@ Save the file to `%appdata%/Stand/Lua Scripts` and run it once to finish the ini
 
 ## Manual Installation
 
+https://github.com/stagnate6628/stand-themerepo/archive/refs/heads/main.zip
+
 1. Open Stand Launchpad.
 2. Open Stand folder and find the Lua Scripts folder. Go inside it.
 3. From the zip, drag `ThemeRepo.pluto`
