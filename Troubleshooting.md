@@ -1,6 +1,6 @@
 # "The directory is not empty"
 
-If you get an error relating to a directory is not empty, find the folder in the Stand directory that is the parent of the directory found in the error. Delete everything in the parent directory.
+If you get an error relating to a directory is not empty, find the folder in the Stand directory that is the parent of the directory found in the error. Delete everything in the parent directory or the directory itself.
 
 For example the error is: `remove: The directory is not empty.: C:\users\username\AppData\Roaming\Stand\Theme\whatever\goes\here`, you can simply delete everything inside `C:\users\username\AppData\Roaming\Stand\Theme` or the folder itself.
 
