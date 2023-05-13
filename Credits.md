@@ -106,4 +106,6 @@ Special thanks to ukn and Jerrrry123 for their initial work in jump starting thi
 
 * Super Saiyan Ginger
 
-* Hollywood Collins
+* Hollywood Collins'
+
+* DarkestAce#1485
