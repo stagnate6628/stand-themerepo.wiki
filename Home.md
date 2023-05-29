@@ -2,7 +2,7 @@
 Navigate the wiki using the sidebar or links below.
 
 ### Contributing
-https://github.com/stagnate6628/stand-themerepo/wiki/Contributing-a-header-theme
+https://github.com/stagnate6628/stand-themerepo/wiki/Contributing
 
 ### Credits
 https://github.com/stagnate6628/stand-themerepo/wiki/Credits
