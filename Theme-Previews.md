@@ -34,6 +34,10 @@ Navigate through themes using the sidebar on the right.
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Circuit.png)
         
 
+## Delusion
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Delusion.png)
+        
+
 ## Discord
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Discord.png)
         
@@ -56,6 +60,10 @@ Navigate through themes using the sidebar on the right.
 
 ## Impulse
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Impulse.png)
+        
+
+## Japanese Chill
+![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Japanese%20Chill.png)
         
 
 ## JinxOnTop
@@ -260,3 +268,4 @@ Navigate through themes using the sidebar on the right.
 
 ## Zeus
 ![](https://raw.githubusercontent.com/stagnate6628/stand-themerepo/main/Previews/Zeus.png)
+        
