@@ -1,3 +1,5 @@
+TLDR: Bundle the content 1:1 to Stand's directories. 
+
 A theme requires at minimum a profile. In addition, you may supply
 - Headers
 - Footers
