@@ -19,7 +19,7 @@ Some themes may come with a lua script to draw additional textures. If the theme
 
 For example if you selected the `Impulse` theme, make sure the `[ThemeRepo] Impulse` lua is loaded.
 
-If you are using "Apply To Active Profile", I HIGHLY recommend you use a new profile that does not have any appearance settings configured. If you do,  then the theme will not apply correctly. 
+If you are using "Apply To Active Profile", I HIGHLY recommend you use a new profile that does not have any appearance settings configured. If you don't, then the theme may not apply correctly.
 
 # Downloading issues
 
@@ -32,11 +32,10 @@ However, if that is not the case then it may help to use Cloudflare's DNS servic
 Create a file called "doh.txt" in your Stand folder. If you already have Stand injected, unload then inject. Now you should be using Cloudflare DNS over HTTPs. This simply routes Stand's traffic through the 1.1.1.1 DNS. [Video guide](https://cdn.discordapp.com/attachments/1072467226495569990/1098047924128194580/SkrqFfW.gif)
 
 # Manual downloading
+**untested as of v1.5.0**
+
 Although you shouldn't have any issues downloading anything, you may attempt to manually install a theme yourself. Download the repository as a zip and find whatever you are looking for. The repository matches Stand's directories practically 1:1 (except for some cases). 
 
 You can reference the **Theme Installation** guide here: https://support-docs.stand.gg/installing-themes/
 
-\*This method doesn't apply well to themes with subheaders/footers. This may require minor code edits.
-
-# If all else fails
-If you have a reproduceable issue, then you can make an issue detailing how to reproduce the issue. Make sure you provide any relevant info.
+\*This method doesn't apply well to themes with subheaders/footers. This may require minor code modifications.
