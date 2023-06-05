@@ -5,7 +5,7 @@ If I have used your header/theme and you want to be added to the list or even re
 
 ***
 
-Special thanks to ukn and Jerrrry123 for their initial work in jump starting this project.
+Special thanks to ukn/Carlos and Jerrrry123 for their initial work in jump starting this project.
 
 ***
 
