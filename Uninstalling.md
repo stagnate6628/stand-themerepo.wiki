@@ -18,4 +18,4 @@ Delete `%appdata%\Stand\Lua Scripts\resources\ThemeRepo`
 
 - Delete unused lua scripts from `%appdata%\Stand\Lua Scripts`
 
-- Ensure that there is an active profile
+- Ensure that there is a valid active profile to load, or else you will be forced into Stand's tutorial again.
