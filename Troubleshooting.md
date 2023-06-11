@@ -25,7 +25,7 @@ If you are using "Apply To Active Profile", I HIGHLY recommend you use a new pro
 
 In most cases, you shouldn't have run into any issue downloading any files.
 
-However, if that is not the case then it may help to use Cloudflare's DNS service https://developers.cloudflare.com/1.1.1.1/.
+However, if that is not the case then it may help to use Cloudflare's DNS service https://1.1.1.1/
 
 **OR**
 
