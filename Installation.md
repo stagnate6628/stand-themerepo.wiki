@@ -1,5 +1,6 @@
 ## Direct Installation
-https://github.com/stagnate6628/stand-themerepo/releases/tag/1.5.0
+
+Find the latest version here: https://github.com/stagnate6628/stand-themerepo/releases
 
 Download the file: `ThemeRepo.pluto` and save to `%appdata%\Stand\Lua Scripts`.
 
