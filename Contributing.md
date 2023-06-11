@@ -10,15 +10,16 @@ A theme requires at minimum a profile. In addition, you may supply
 Themes without any distinctive aspect to them will not be added to the repository. This helps in making the repository easier to maintain.
 
 ## Profiles
-- Use the latest Tree Compatibility Version (v46 as of 21/4/2023)
+- Use the latest Tree Compatibility Version (v47 as of 10/6/2023)
 
 - Should be clean and not provide additional functionality outside of customizing Stand (such as user-specific features or disabling controls)
 
 \*Note that it doesn't appear that using the latest tree version matters, but as long as it is pretty recent then the script should not have any issues.
+
 ## Header
 - If you want Stand to manage headers: Use a `"Custom Header"` folder.
 
-- If you want a lua script to manage headers: Dump "non-generic" files in the root directory of the theme
+- If you want a lua script to manage headers: Dump "non-standard" files in the root directory of the theme. In the future, they may be a better implementation for this.
 
 - If you do not want a header: do nothing.
 
@@ -34,4 +35,4 @@ Themes without any distinctive aspect to them will not be added to the repositor
 - If any are missing, their defaults will be used.
 
 ## Lua Scripts
-- Supply lua scripts that add to the menu's appearance, such as Pulsive.
+- Supply lua scripts that add to the menu's appearance, such as the Pulsive lua.
