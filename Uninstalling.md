@@ -1,7 +1,5 @@
-# Default Textures/Font
+# Default Files
 Before uninstalling the script, there are utilities to make the transition back easier (ThemeRepo>Configuration>Reset). They delete the associated items and reloads them, effectively a "clean install". 
-
-Continue to the next section to uninstall the script.
 
 # Uninstalling
 
